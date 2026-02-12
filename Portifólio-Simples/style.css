@@ -1,0 +1,39 @@
+body {
+    padding: 50;
+    margin: 50;
+    background-color: black;
+    color: white;
+}
+ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50px;
+}
+.center {
+    text-align: center;
+}
+p {
+    margin: 0px;
+    padding: 0px;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+}
+.container {
+    padding: 0px 50px;
+}
+li {
+    color: green;
+}
+h3 {
+    color: green;
+}
